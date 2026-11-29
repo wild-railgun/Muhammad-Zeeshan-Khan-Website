@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Zeeshan Khan — Model</title>
+  <meta name="description" content="Portfolio of Muhammad Zeeshan Khan, fashion and commercial model: portraits, traditional menswear, formal, editorial and activewear.">
+  <meta property="og:title" content="Muhammad Zeeshan Khan — Model">
+  <meta property="og:description" content="Fashion and commercial model portfolio.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/share.jpg">
+  <meta name="theme-color" content="#f4f3f1">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to portfolio</a>
+
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Muhammad Zeeshan Khan, back to top">MZK</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Fashion &amp; Commercial Model</p>
+        <h1><span>Muhammad</span> <span>Zeeshan</span> <span>Khan</span></h1>
+        <div class="actions">
+          <a class="btn btn-solid" href="#work">View portfolio</a>
+          <a class="btn" href="#contact">Book now</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="assets/img/hero.webp"
+             srcset="assets/img/hero-small.webp 800w, assets/img/hero.webp 1024w"
+             sizes="(max-width: 860px) 100vw, 50vw"
+             width="1024" height="1536" fetchpriority="high"
+             alt="Muhammad Zeeshan Khan leaning against a wall in a dark overcoat">
+      </figure>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section-head">
+        <h2>Selected work</h2>
+        <div class="filters" role="group" aria-label="Filter portfolio">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="portraits" aria-pressed="false">Portraits</button>
+          <button type="button" data-filter="traditional" aria-pressed="false">Traditional</button>
+          <button type="button" data-filter="formal" aria-pressed="false">Formal</button>
+          <button type="button" data-filter="editorial" aria-pressed="false">Editorial</button>
+          <button type="button" data-filter="casual" aria-pressed="false">Casual &amp; Active</button>
+        </div>
+      </div>
+      <ul class="grid" id="grid"></ul>
+      <div class="more">
+        <button class="btn" type="button" id="more" hidden>Show more</button>
+      </div>
+      <noscript><p>Please enable JavaScript to view the portfolio.</p></noscript>
+    </section>
+
+    <section class="section about" id="about">
+      <figure>
+        <img src="assets/img/about.webp" width="1200" height="1600" loading="lazy"
+             alt="Black and white portrait of Muhammad Zeeshan Khan seated">
+      </figure>
+      <div class="about-text">
+        <p class="eyebrow">About</p>
+        <h2>Range in front of the camera.</h2>
+        <p>Muhammad Zeeshan Khan is a model whose portfolio moves from richly embroidered sherwanis and sharp evening tailoring to activewear campaigns and experimental editorial work.</p>
+        <ul class="services">
+          <li><span>Fashion &amp; editorial</span></li>
+          <li><span>Traditional &amp; bridal menswear</span></li>
+          <li><span>Formal &amp; tailoring</span></li>
+          <li><span>Commercial, casual &amp; activewear</span></li>
+        </ul>
+        <dl class="stats" id="stats" hidden></dl>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">Bookings &amp; collaborations</p>
+      <h2>Let’s work together.</h2>
+      <ul class="contact-list" id="contactList"></ul>
+      <p class="contact-empty" id="contactEmpty">Contact details coming soon.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Muhammad Zeeshan Khan</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lb-close" aria-label="Close">Close</button>
+    <button type="button" class="lb-nav lb-prev" aria-label="Previous photo">←</button>
+    <img id="lbImg" src="data:," alt="">
+    <button type="button" class="lb-nav lb-next" aria-label="Next photo">→</button>
+    <p class="lb-meta" aria-live="polite"><span id="lbCaption"></span><span id="lbCount"></span></p>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
