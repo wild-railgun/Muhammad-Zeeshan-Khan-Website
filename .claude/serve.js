@@ -1,8 +1,8 @@
-// Minimal local preview server for the website folder.
+// Minimal local preview server for the website.
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const root = path.join(__dirname, '..', 'website');
+const root = path.join(__dirname, '..');
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml' };
 
 http.createServer((req, res) => {
